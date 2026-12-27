@@ -17,7 +17,7 @@
 
 1. Сделайте копию своих сохранений.
 2. Установите [MelonLoader](https://github.com/LavaGang/MelonLoader) 0.7.2 и один раз запустите игру.
-3. Положите `CoastalHordeSurvival.dll` из раздела Releases в папку `Mods` игры.
+3. [Скачайте CoastalHordeSurvival.dll](https://github.com/POWERonPC/CoastalHordeSurvival/raw/main/release/CoastalHordeSurvival.dll) и положите в папку `Mods` игры.
 4. Загрузите выживание на Прибрежном шоссе. Лучше завести для этого отдельную игру.
 
 Чтобы убрать мод, удалите этот файл из `Mods`.
@@ -48,3 +48,6 @@ dotnet build -c Release -p:TldDir="C:\путь\к\TheLongDark"
 Неофициальный мод. The Long Dark принадлежит Hinterland Studio; файлов игры в репозитории нет, подложка карты нарисована по рельефу игры. Код — под лицензией MIT.
 
 Канал: [POWERonPC](https://www.youtube.com/@POWERonPC)
+
+## Версия 1.15.0
+Новое: своё событие или задание у каждого костра и погоня на пути к гаражу. Обе части новые, поэтому возможны ошибки: пишите о них в [Issues](https://github.com/POWERonPC/CoastalHordeSurvival/issues).
