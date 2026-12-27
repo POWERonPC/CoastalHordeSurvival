@@ -17,7 +17,7 @@
 
 1. Сделайте копию своих сохранений.
 2. Установите [MelonLoader](https://github.com/LavaGang/MelonLoader) 0.7.2 и один раз запустите игру.
-3. [Скачайте CoastalHordeSurvival.dll](https://github.com/POWERonPC/CoastalHordeSurvival/raw/main/release/CoastalHordeSurvival.dll) и положите в папку `Mods` игры.
+3. [Скачайте CoastalHordeSurvival.dll](https://github.com/POWERonPC/CoastalHordeSurvival/releases/latest/download/CoastalHordeSurvival.dll) и положите в папку `Mods` игры.
 4. Загрузите выживание на Прибрежном шоссе. Лучше завести для этого отдельную игру.
 
 Чтобы убрать мод, удалите этот файл из `Mods`.
