@@ -15,6 +15,13 @@
 ## Установка
 Проверено на The Long Dark 2.61 и MelonLoader 0.7.2.
 
+### Автоматически
+1. [Скачайте HordeInstaller.zip](https://github.com/POWERonPC/CoastalHordeSurvival/releases/latest/download/HordeInstaller.zip) и распакуйте в любую папку, кроме папки игры.
+2. Закройте игру, запустите «Установить Орду.bat» и нажмите «Установить «Орду»».
+
+Установщик копирует сохранения в «Документы», скачивает MelonLoader 0.7.2 и мод с GitHub и сверяет контрольные суммы. Уже установленный MelonLoader и другие моды не трогает. Код открыт: [installer/HordeInstaller.ps1](installer/HordeInstaller.ps1). Нужны Windows и [.NET 6.0 Runtime x64](https://dotnet.microsoft.com/download/dotnet/6.0).
+
+### Вручную
 1. Сделайте копию своих сохранений.
 2. Установите [MelonLoader](https://github.com/LavaGang/MelonLoader) 0.7.2 и один раз запустите игру.
 3. [Скачайте CoastalHordeSurvival.dll](https://github.com/POWERonPC/CoastalHordeSurvival/releases/latest/download/CoastalHordeSurvival.dll) и положите в папку `Mods` игры.
